@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniPrint Privacy Policy</title>
+<meta name="description" content="Privacy policy of the OmniPrint Android app. No account, no ads, no tracking, and no server.">
+<meta name="theme-color" content="#10131f">
+
+<!-- BEFORE YOU UPLOAD: use Find and Replace for these two texts, everywhere in this file.
+     YOUR_DEVELOPER_NAME  = your developer name, exactly as on Google Play
+     YOUR_EMAIL@example.com  = an email address that you read -->
+
+<style>
+  :root {
+    --night: #10131f; --deep: #1b2140; --blue: #2b3fd6; --cyan: #12b5d3; --magenta: #e5307f; --yellow: #ffc233;
+    --desk: #e9ecf4; --paper: #ffffff; --text: #171a26; --soft: #515869; --line: #d3d8e4; --tint: #f1f3f8;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --blue: #afbbff; --desk: #0c0e16; --paper: #161925; --text: #e6e8f0; --soft: #b4bacb; --line: #343949; --tint: #1f2433; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--desk); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1, h2, .brand { font-family: "Bricolage", system-ui, sans-serif; line-height: 1.15; text-wrap: balance; }
+  a { color: var(--blue); text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 4px; }
+
+  .hero { background: linear-gradient(135deg, var(--night), var(--deep)); color: #fff; }
+  .hero-inner { max-width: 1080px; margin: auto; padding: 28px 24px 120px; display: grid; grid-template-columns: 1fr auto; gap: 24px 48px; align-items: center; }
+  .brand { font-size: 22px; }
+  .brand span { color: var(--cyan); }
+  h1 { font-size: clamp(38px, 7vw, 64px); letter-spacing: -0.02em; margin: 20px 0 16px; }
+  .hero p { margin: 0; max-width: 34em; color: #d5d9e8; }
+  .hero .dates { margin-top: 16px; font-size: 15px; color: #b4bacb; }
+  #logo { width: 230px; height: 230px; display: block; }
+
+  .layout { max-width: 1080px; margin: -72px auto 0; padding: 0 24px 64px; display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 40px; align-items: start; }
+  nav { position: sticky; top: 24px; padding-top: 96px; font-size: 15px; }
+  nav a { display: block; padding: 6px 12px; color: var(--soft); text-decoration: none; border-radius: 8px; }
+  nav a:hover { color: var(--text); }
+  nav a[aria-current] { color: var(--text); background: var(--paper); font-weight: 600; }
+
+  .sheet { background: var(--paper); padding: clamp(24px, 5vw, 56px) clamp(20px, 5vw, 60px) 72px;
+    --tooth: 11px; /* torn paper edge */
+    -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / calc(2 * var(--tooth)) 100%;
+    mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / calc(2 * var(--tooth)) 100%; }
+  section { scroll-margin-top: 24px; }
+  section + section { margin-top: 44px; }
+  h2 { font-size: 27px; margin: 0 0 12px; }
+  p { margin: 0 0 14px; max-width: 65ch; }
+  ul { margin: 0 0 14px; padding-left: 22px; max-width: 65ch; }
+  li { margin-bottom: 8px; }
+  li::marker { color: var(--cyan); }
+  .short { background: var(--tint); border-radius: 16px; padding: 22px 24px; }
+  .short ul { margin: 0; }
+
+  .scroll { overflow-x: auto; margin-bottom: 14px; }
+  table { border-collapse: collapse; width: 100%; min-width: 480px; font-size: 16px; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+  thead th { color: var(--soft); font-weight: 600; font-size: 14px; }
+  tbody th { font-weight: 600; width: 36%; }
+
+  .setup { background: var(--yellow); color: #171a26; padding: 12px 24px; text-align: center; font-weight: 600; }
+  footer { text-align: center; color: var(--soft); font-size: 15px; padding: 0 24px 40px; }
+
+  @media (max-width: 820px) {
+    .hero-inner { grid-template-columns: 1fr; padding-bottom: 104px; }
+    #logo { display: none; }
+    .layout { grid-template-columns: minmax(0, 1fr); padding: 0 12px 40px; }
+    nav { display: none; }
+  }
+  @media (max-width: 560px) {
+    table { min-width: 0; }
+    thead { display: none; }
+    tbody tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    tbody th, td { display: block; width: auto; padding: 0; border: 0; }
+    td { color: var(--soft); }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print {
+    .hero { background: none; color: #000; } .hero p, .hero .dates { color: #333; } nav, #logo, .setup { display: none; }
+    .layout { display: block; margin: 0; } .sheet { -webkit-mask: none; mask: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="brand">Omni<span>Print</span></div>
+      <h1>Privacy Policy</h1>
+      <p>OmniPrint prints from your Android phone straight to your printer. Your documents never go to us, because we don't run a server that could receive them.</p>
+      <p class="dates">Effective 25 December 2026</p>
+    </div>
+    <canvas id="logo" width="460" height="460" aria-hidden="true"></canvas>
+  </div>
+</header>
+
+<div class="layout">
+  <nav aria-label="Sections">
+    <a href="#summary">In short</a>
+    <a href="#who">Who we are</a>
+    <a href="#stored">What stays on your phone</a>
+    <a href="#sent">What is sent to a printer</a>
+    <a href="#permissions">Permissions</a>
+    <a href="#delete">Keeping and deleting</a>
+    <a href="#security">Security</a>
+    <a href="#others">Google Play</a>
+    <a href="#children">Children</a>
+    <a href="#changes">Changes</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main class="sheet">
+    <section id="summary">
+      <h2>In short</h2>
+      <div class="short">
+        <ul>
+          <li>There is no account and no sign-in.</li>
+          <li>We, the developer, don't collect, receive, sell or share your personal data.</li>
+          <li>The app has no ads, no analytics and no tracking tools.</li>
+          <li>Documents are prepared on your phone and sent only to the printer you choose.</li>
+          <li>You can delete everything the app has stored at any time.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="who">
+      <h2>Who we are</h2>
+      <p>OmniPrint is an Android app published by Anurag Mishra ("we"). This policy covers the OmniPrint app. For privacy questions, write to <a href="mailto:YOUR_EMAIL@example.com">anuragnitw6@gmail.com</a>.</p>
+    </section>
+
+    <section id="stored">
+      <h2>What stays on your phone</h2>
+      <p>OmniPrint needs some information to print. It is kept in the app's private storage, and we can't access it.</p>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Information</th><th scope="col">Why the app keeps it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Documents, photos and text you open, share or print with OmniPrint</th><td>To prepare the print, and to let you print it again from Recent</td></tr>
+          <tr><th scope="row">Recent print jobs: file name, paper type, printer name, time and result</th><td>To show the Recent list</td></tr>
+          <tr><th scope="row">Printers you connected: name, network or Bluetooth address, or USB model number</th><td>To connect again without searching</td></tr>
+          <tr><th scope="row">Printer settings, such as its language and serial speed</th><td>So you only choose them once</td></tr>
+        </tbody>
+      </table></div>
+      <p>The app sees only the files you pick or share with it. It doesn't look through your other photos or files.</p>
+    </section>
+
+    <section id="sent">
+      <h2>What is sent to a printer</h2>
+      <p>When you tap Print, OmniPrint sends the document to the printer you selected, over your local network, Bluetooth or a USB cable. Some network printers also receive the document's name and the app name "OmniPrint". The app sends this only because you asked it to print.</p>
+      <p>The app needs Android's internet permission to reach Wi-Fi printers. It refuses to connect to addresses outside your local network. If you type a printer's name instead of its IP address, your network's name service may be asked to look up that name.</p>
+      <p>A printer, or the person or company that runs it, may keep copies or logs of print jobs. We have no control over that. Take care with private documents on a shared printer.</p>
+      <p>The Demo printer isn't a real printer. It shows the page on your phone and sends nothing.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>Permissions</h2>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Permission</th><th scope="col">What it is used for</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Internet and network state</th><td>Finding and reaching printers on your local network</td></tr>
+          <tr><th scope="row">Nearby devices (Bluetooth), Android 12 and newer</th><td>Finding and connecting to Bluetooth printers. It isn't used to work out your location.</td></tr>
+          <tr><th scope="row">Location, Android 8 to 11 only</th><td>These Android versions require it for any Bluetooth search. OmniPrint doesn't read, store or send your location.</td></tr>
+          <tr><th scope="row">USB access</th><td>Printing by cable. Android asks you for each device.</td></tr>
+          <tr><th scope="row">Print service, if you turn it on</th><td>Receiving the documents you print to OmniPrint from other apps</td></tr>
+        </tbody>
+      </table></div>
+      <p>Wi-Fi and USB printing work without the Bluetooth or location permission. You can change permissions at any time in Android's settings.</p>
+    </section>
+
+    <section id="delete">
+      <h2>Keeping and deleting your data</h2>
+      <ul>
+        <li>The app keeps your 12 most recent print jobs and their documents. Older ones are deleted automatically.</li>
+        <li>Documents you opened but didn't print are deleted the next time the app starts, once they are more than a day old.</li>
+        <li>The app remembers up to 8 printers, along with the settings you chose for them, until you delete the app's data.</li>
+        <li>Temporary print files are deleted when a job ends. If the app was interrupted, they are deleted the next time it starts.</li>
+      </ul>
+      <p><strong>To delete everything now:</strong> open Android Settings, go to Apps, then OmniPrint, then Storage, and choose Clear storage or Clear data. Uninstalling the app also deletes it.</p>
+      <p>We hold no copy, so there is nothing for us to delete on our side. OmniPrint turns off Android's cloud backup for its data.</p>
+    </section>
+
+    <section id="security">
+      <h2>Security</h2>
+      <p>Android keeps the app's storage separate from other apps. Most printers don't support encryption, so print jobs usually travel unencrypted across your local network. Use a Wi-Fi network you trust when you print private documents.</p>
+    </section>
+
+    <section id="others">
+      <h2>Google Play</h2>
+      <p>If you install OmniPrint from Google Play, Google handles your data under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. Google may show us general figures such as install counts, and technical crash reports from people who share diagnostics with Google. These reports don't contain your documents.</p>
+    </section>
+
+    <section id="children">
+      <h2>Children</h2>
+      <p>OmniPrint is a general tool and isn't aimed at children. We don't collect personal data from anyone, including children.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>If the app starts to handle data differently, we will update this page and its effective date before or when the change is released.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Anurag Mishra<br><a href="mailto:YOUR_EMAIL@example.com">anuragnitw6@gmail.com</a></p>
+    </section>
+  </main>
+</div>
+
+<footer>OmniPrint by Anurag Mishra</footer>
+
+<script>
+  // A yellow reminder that disappears once the two placeholders are filled in.
+  if (document.body.innerText.includes("Anurag " + "Mishra") || document.body.innerHTML.includes("anuragnitw6" + "@gmail.com")) {
+    const bar = document.createElement("div");
+    bar.className = "setup";
+    bar.textContent = "Not ready to publish: replace the developer name and email in index.html.";
+    document.body.prepend(bar);
+  }
+
+  // Marks the section being read in the side menu.
+  const links = [...document.querySelectorAll("nav a")];
+  const sections = links.map(a => document.querySelector(a.hash));
+  function mark() {
+    let current = 0;
+    sections.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * 0.35) current = i; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) current = sections.length - 1;
+    links.forEach((a, i) => i === current ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+  }
+  addEventListener("scroll", mark, { passive: true });
+  mark();
+
+  // The app's logo, printed dot by dot as in its splash screen.
+  const canvas = document.getElementById("logo"), g = canvas.getContext("2d"), N = 25, cell = canvas.width / N;
+  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+  const part = (c, r) => {
+    const d = Math.hypot(c - 12, r - 12);
+    if (r >= 12 && c >= 8 && c <= 16) return 2;
+    if (r >= 12 && c >= 7 && c <= 17) return 0;
+    return d >= 7.4 && d <= 11.6 ? 1 : 0;
+  };
+  function draw(progress) {
+    const head = progress * (N + 5) - 1;
+    g.clearRect(0, 0, canvas.width, canvas.height);
+    for (let r = 0; r < N && r <= head; r++) for (let c = 0; c < N; c++) {
+      const p = part(c, r), age = head - r, heat = Math.max(0, 1 - age / 4.5);
+      const cool = p === 2 ? [18, 181, 211] : [255, 255, 255];
+      const color = p ? mix(mix(cool, [229, 48, 127], heat), [255, 194, 51], heat * heat) : cool;
+      g.fillStyle = `rgba(${color},${p ? 1 : 0.16})`;
+      g.beginPath();
+      g.arc((c + 0.5) * cell, (r + 0.5) * cell, cell * (p ? 0.44 : 0.07) * Math.min(age / 1.6, 1), 0, 7);
+      g.fill();
+    }
+  }
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) draw(1);
+  else {
+    const start = performance.now();
+    requestAnimationFrame(function step(now) {
+      const t = Math.min(Math.max((now - start) / 1500, 0), 1);
+      draw(t);
+      if (t < 1) requestAnimationFrame(step);
+    });
+  }
+</script>
+
+<!-- Heading font: Bricolage Grotesque, SIL Open Font License 1.1. Built in, so the page contacts no other site. -->
+<style>@font-face { font-family: "Bricolage"; font-weight: 700 800; font-display: swap; src: url(data:font/woff2;base64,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) format("woff2"); }</style>
+</body>
+</html>
